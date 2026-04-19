@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Her Book</title>
+    <meta
+      name="description"
+      content="A private little digital first edition for an unfinished love story."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow-left"></div>
+    <div class="page-glow page-glow-right"></div>
+
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">A growing little archive</p>
+        <h1>
+          For the girl
+          <span>still writing the ending.</span>
+        </h1>
+        <p class="intro">
+          A subtle flex for the guys "my gf wrote a book about us..."
+        </p>
+
+        <div class="hero-notes">
+          <div class="note-card">
+            <p class="note-label">Current status</p>
+            <p class="note-value">
+              <span id="published-count">0</span>/20 chapters unlocked
+            </p>
+            <p id="status-line" class="note-subtle"></p>
+          </div>
+          <div class="note-card note-card-quote">
+            <p class="note-label">Little idea</p>
+            <p class="note-script">“A first edition before the first edition.”</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="library-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="panel-kicker">The chapter wall</p>
+            <h2>The book with NO NAME ??</h2>
+          </div>
+          <p class="panel-copy">
+            
+          </p>
+        </div>
+
+        <div id="chapter-grid" class="chapter-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <template id="chapter-card-template">
+      <article class="chapter-card">
+        <div class="chapter-card-inner">
+          <p class="chapter-type"></p>
+          <h3 class="chapter-title"></h3>
+          <p class="chapter-meta"></p>
+          <span class="chapter-mark" aria-hidden="true"></span>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
